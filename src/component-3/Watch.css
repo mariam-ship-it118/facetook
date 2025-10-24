@@ -1,0 +1,17 @@
+.disa{
+    display: flex;
+    justify-content: space-between;
+    width: 5%;
+    align-items: center;
+    margin-left: 1%;
+    
+}
+
+.wtch{
+    width: 20%;
+    height: 20%;
+}
+
+.mt{
+    margin-top: 5%;
+}

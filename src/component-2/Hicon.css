@@ -1,0 +1,24 @@
+.dis{
+    display: flex;
+    justify-content: space-between;
+  width: 90%;
+  background-color: white;
+
+}
+
+
+.disia{
+  display: flex;
+  justify-content: space-between;
+  width: 30%;
+}
+
+
+.ff{
+  width: 8%;
+  height: 70%;
+  margin-left: -80%;
+  margin-right: 70%;
+  margin-top: 2%;
+}
+
